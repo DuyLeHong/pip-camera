@@ -87,7 +87,7 @@ More on the [PIP Camera blog](https://pip-camera.pages.dev/blog/).
 A PIP photo shows the same picture twice: a sharp copy inside a frame such as a heart, bottle or polaroid, and a blurred or recolored copy as the background. [Read more](https://pip-camera.pages.dev/blog/what-is-pip-photo/).
 
 **Does PIP Camera have a subscription or a watermark?**
-No. There is no subscription, no in-app purchases and no watermark, in HD or in 4K. The app is supported by ads. Frames marked VIDEO and 4K export unlock after a short video.
+No. There is no subscription, no in-app purchases and no watermark, in HD or in 4K.
 
 **Is PIP Camera on Android?**
 Yes. It is on [Google Play](https://play.google.com/store/apps/details?id=com.app.pipcamera6886) for Android phones and on the [App Store](https://apps.apple.com/app/id1601811676) for iPhone and iPad.
